@@ -1,3 +1,3 @@
-# PrjSort 프로젝트
+# PrjThread 프로젝트
 
 ##
